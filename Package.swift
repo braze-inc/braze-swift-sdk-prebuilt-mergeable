@@ -40,28 +40,28 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "BrazeKit",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.0/BrazeKit.zip",
-      checksum: "249104f540046bdafb3bdff1a46a285010a53b7af6fca229e8e23c14b54f586d"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.1/BrazeKit.zip",
+      checksum: "806e4245e5582e18ccb601b9d72559029b35881b16c1f7a0782101e02f4c6001"
     ),
     .binaryTarget(
       name: "BrazeUI",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.0/BrazeUI.zip",
-      checksum: "6213938c851e06d8d9533934e24f1d2c357845df5b53d15082ae578d1db66f9f"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.1/BrazeUI.zip",
+      checksum: "067b983f68b077c188bf1c2aa877b68056a3caf15963192ac69f8ab15af33b91"
     ),
     .binaryTarget(
       name: "BrazeLocation",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.0/BrazeLocation.zip",
-      checksum: "c695f1936ea0d811b8a03865460dbe94a12f93c57bae8c02d0806eec1cf4a30c"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.1/BrazeLocation.zip",
+      checksum: "d646c8c1e1bc597aa701cca1b53c61fd934eb2b37e037742d749a045114e48dc"
     ),
     .binaryTarget(
       name: "BrazeNotificationService",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.0/BrazeNotificationService.zip",
-      checksum: "18862bfa32d324bbc3f5833bfec4fb0d900acc91ac223d24be4e5e75a7ffc13c"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.1/BrazeNotificationService.zip",
+      checksum: "82d203f66fede790ccc6e2193678bd64f252d4eb49de76d37cfedf5bfcb3c241"
     ),
     .binaryTarget(
       name: "BrazePushStory",
-      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.0/BrazePushStory.zip",
-      checksum: "1ccc82f12dda1bae1ed4c7efc46a5c6006ce9ff2cc4ee9a6f57750144260b876"
+      url: "https://github.com/braze-inc/braze-swift-sdk-prebuilt-mergeable/releases/download/20.0.1/BrazePushStory.zip",
+      checksum: "ef53139998cbc817567b0f89f930f14770dd1f3f841271e54fc700a3e9036fe4"
     ),
   ]
 )
